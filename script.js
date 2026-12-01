@@ -1,7 +1,7 @@
 /**
  * NOIR & SAGE — CONTEMPORARY DINING
  * Vanilla JavaScript Interactive Engine
- * Author / Crafted by: Rajinderjit Kaur
+ * Author / Crafted by: Mehar Aneja--
  */
 
 document.addEventListener('DOMContentLoaded', () => {

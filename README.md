@@ -1,6 +1,6 @@
 # NOIR & SAGE — Where Fire Meets Finesse
 ### Contemporary Dining Experience · Single-Page Web Showcase
-**Crafted & Designed by:** Rajinderjit Kaur
+**Crafted & Designed by:** Mehar Aneja
 
 ---
 
@@ -105,7 +105,7 @@ To demonstrate pure mastery of foundational web technologies, this project uses 
 
 12. **Footer & Attribution**:
     - Brand manifesto, navigation, social links, legal notices.
-    - Custom credit: **"Crafted & Designed by Rajinderjit Kaur"**.
+    - Custom credit: **"Crafted & Designed by Mehar Aneja"**.
 
 ---
 
@@ -134,5 +134,5 @@ You can open the project directly in any modern browser without any build tools 
 3. Open `http://localhost:3000` in your web browser.
 
 ---
-*© 2026 Noir & Sage. Designed & Developed by Rajinderjit Kaur.*
+*© 2026 Noir & Sage. Designed & Developed by Mehar Aneja.*
 
